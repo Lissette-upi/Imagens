@@ -5,6 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="claude:viewport-fit-sides" content="cover">
 <title>Correo institucional en Moodle — Docentes</title>
+<meta name="description" content="Guía para docentes: el aviso de cambio de contraseña de Moodle ahora llega a tu correo institucional. Cómo acceder por Outlook.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Correo institucional en Moodle — Guía para docentes">
+<meta property="og:description" content="El aviso de cambio de contraseña de Moodle ahora llega a tu correo institucional. Guía paso a paso para acceder por Outlook.">
+<meta property="og:image" content="https://lissette-upi.github.io/Imagens/upi-logo.png">
+<meta property="og:url" content="https://lissette-upi.github.io/Imagens/guia-correo-institucional-docentes.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Correo institucional en Moodle — Guía para docentes">
+<meta name="twitter:description" content="El aviso de cambio de contraseña de Moodle ahora llega a tu correo institucional. Guía paso a paso para acceder por Outlook.">
+<meta name="twitter:image" content="https://lissette-upi.github.io/Imagens/upi-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -240,6 +250,13 @@ footer{text-align:center; color:var(--ink-soft); font-size:13px; margin-top:40px
   .stage-nav{flex-wrap:wrap;}
   .nav-btn{flex:1; justify-content:center;}
   .step-dot{width:26px; height:26px; min-width:26px; font-size:12px;}
+}
+
+@media print{
+  body{background:#fff;}
+  .stepper, .stage-nav{display:none !important;}
+  .stage{display:flex !important; page-break-inside:avoid; margin-bottom:28px;}
+  .stage:not(:last-of-type){border-bottom:1px solid var(--line); padding-bottom:24px;}
 }
 </style>
 </head>
